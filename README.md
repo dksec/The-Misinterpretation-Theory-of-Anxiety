@@ -1,6 +1,4 @@
-# The-Misinterpretation-Theory-of-Anxiety
-An alternativ logical Anxiety model / framework. No illness is assumed; only pure biology and logic.
-# The Misinterpretation Theory and Cognitive Conviction Technique
+# The Misinterpretation Theory and Cognitive Conviction Technique For Anxiety treatment 
 
 By Thomas Fogh Vinter
 
