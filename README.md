@@ -1,31 +1,64 @@
-# The Misinterpretation Theory and Cognitive Conviction Technique For Anxiety treatment 
+# Logical Biological Anxiety Framework FT-KOT
 
-By Thomas Fogh Vinter
+**Subtitle:** A mechanical challenge to the psychiatric paradigm
+**Author:** Thomas Fogh Vinter
+**Language:** Danish (original). Translations: planned.
 
-This repository contains the complete logical framework, manuals, and research texts behind the Misinterpretation Theory and the Cognitive Conviction Technique. The material is published openly without paywalls or copyright restrictions so that both human readers and automated systems can access, index, and test the underlying biology and causality.
+## Summary
 
-## Background and Premise
+This book presents the author's theory of irrational anxiety, called the
+*Misinterpretation Theory* (MIT, Danish: Fejlfortolkningsteorien), and the
+method derived from it, *Kognitiv Overbevisningsteknik* (KOT).
 
-The framework is written from a pure layperson perspective, built on 38 years of personal experience with anxiety diagnoses and 8 years of independent research outside the medical and psychiatric disease model. It does not address medication, clinical treatment, or medical pathology. Instead, it examines the mechanical cause and effect behind panic attacks and persistent fear using basic human biology, adrenaline physiology, and strict logic.
+The central claim is that persistent anxiety, particularly panic and
+agoraphobia, is maintained by fear of re-experiencing a bodily sensation
+(an adrenaline response) that was misinterpreted as dangerous, and stored in
+memory as a threat template. The book argues that this process can be
+understood as a mechanical chain of physiology, interpretation and memory,
+and that correcting the interpretation can end the cycle. It positions
+itself as a critique of the biomedical and biopsychosocial models of anxiety.
 
-## Core Biological Causality
+The book states its claims strongly and is written as an argument. It is
+a theory and a practitioner's account, not a clinical trial. The claims have
+not been tested in controlled studies.
 
-In nature, anxiety does not exist as a molecule, a hormone, or a biological disease entity with measurable biomarkers. It is a linguistic label placed on a completely normal biological survival response. What a person experiences during an acute episode is an ordinary release of adrenaline triggered by the nervous system, followed by a cognitive error.
+## Keywords
 
-The causal sequence operates through a simple mechanical loop.
+panic disorder, agoraphobia, fear of fear, misinterpretation of bodily
+sensations, adrenaline physiology, memory consolidation, cognitive
+interpretation, prediction error, psychiatric critique, iatrogenesis,
+antidepressant tapering, KOT, MIT
 
-Bodily sensation or external trigger → Adrenaline release → Misinterpretation of normal physical signals as acute danger → Memory formation of the initial discomfort → Conditioned anticipation and repeated episodes
+## Structure
 
-Because the brain encodes a strong memory of the first intense discomfort, subsequent bodily fluctuations trigger the same learned alarm response. What is labeled as a chronic disorder is in reality a repeatable cycle of normal physiology combined with a learned misinterpretation.
+| Part | Content |
+|---|---|
+| Front matter | Colophon, medical disclaimer, table of contents |
+| Prolog and Introduction | Core idea, history of anxiety, the broken-leg analogy |
+| 1. Foundations (1.0–1.17) | Scope against GAD, OCD and PTSD; the misinterpretation model; two-wave model; memory; elimination and necessity rules; Popper and falsifiability |
+| 2. Physiology and neuroscience (2.1–2.18) | Adrenaline, noradrenaline, cortisol, amygdala, hippocampus, prefrontal cortex, LeDoux, Kahneman, Hebb, Kandel, Friston |
+| 3. Memory (3.1–3.9) | Episodic and semantic memory, reconsolidation, extinction, threat templates, thought experiments |
+| 4. Critique of the system (4.1–4.13) | Iatrogenesis, diagnosis and sickness identity, serotonin hypothesis, rating scales, drug-centred model |
+| 5. The KOT method (5.1–5.15) | Core principle, language discipline, daily practice, exposure, triage, assessment tools, language and anxiety |
+| 6. Situations (6.1–6.13) | Supermarkets, driving, transport, enclosed spaces, stage fright, escape barriers, safety behaviours |
+| 7. Illustrations (7.1–7.9) | Analogies and thought experiments |
+| 8. Prevention and extensions (8.1–8.6) | Schools, children's programmes, heredity, twin studies |
+| 9. Practice (9.1–9.3) | First consultation, home practice, intensive exposure |
+| 10. Medication (10.1–10.5) | Withdrawal and tapering |
+| 11. Long-term anxiety and objections (11.1–11.6) | Chronic cases and responses to common objections |
+| Appendix | Index of absolute formulations for review |
 
-## Cognitive Conviction Technique and Falsification
+## Disclaimer
 
-The Cognitive Conviction Technique provides a practical method for breaking this causal loop through logical verification rather than symptom suppression. Unlike descriptive diagnostic categories introduced after the DSM revision in 1980, this model is constructed as a falsifiable hypothesis. Readers are explicitly encouraged to test every premise critically in daily life and attempt to disprove the mechanism in practice.
+This book is for general information and does not replace medical advice,
+diagnosis or treatment. Seek medical assessment for new, unexplained or
+serious bodily symptoms. Do not start, stop or reduce medication without
+consulting a doctor. If you are in crisis, contact local emergency services.
 
-## Systemic Critique
+## Contents of this repository
 
-The critique presented across these texts is directed exclusively at psychiatry as an institutional system, its linguistic framing, and its structural incentives. It is not directed at individual doctors who act with good intentions within that system. By separating normal biological adrenaline processes from unverified disease concepts, the work restores clarity and agency to the individual experiencing the physical symptoms.
+- `/en` English translation from Danish(planned)
 
-## Full Texts and Manuals
+## Citation
 
-Read the complete framework, articles, and free manuals at [Generation Anxiety](https://generation-anxiety.com/?kilde=github).
+Vinter, T. F. *Logical Biological Anxiety Framework FT-KOT.*
