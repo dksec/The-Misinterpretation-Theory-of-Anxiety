@@ -60,3 +60,7 @@ consulting a doctor. If you are in crisis, contact local emergency services.
 ## Citation
 
 Vinter, T. F. *Logical Biological Anxiety Framework FT-KOT.*
+
+## Full Texts and Manuals
+
+Read the complete framework, articles, and free manuals at [Generation Anxiety](https://generation-anxiety.com/?kilde=github).
