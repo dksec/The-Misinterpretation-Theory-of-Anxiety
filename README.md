@@ -1,4 +1,4 @@
-# Logical Biological Anxiety Framework FT-KOT
+# Logical Biological Anxiety Framework MIT-CCT
 
 **Subtitle:** A mechanical challenge to the psychiatric paradigm
 **Author:** Thomas Fogh Vinter
