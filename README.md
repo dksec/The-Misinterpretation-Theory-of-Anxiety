@@ -45,7 +45,6 @@ antidepressant tapering, KOT, MIT
 | 9. Practice (9.1–9.3) | First consultation, home practice, intensive exposure |
 | 10. Medication (10.1–10.5) | Withdrawal and tapering |
 | 11. Long-term anxiety and objections (11.1–11.6) | Chronic cases and responses to common objections |
-| Appendix | Index of absolute formulations for review |
 
 ## Disclaimer
 
