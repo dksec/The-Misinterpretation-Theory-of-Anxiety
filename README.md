@@ -55,7 +55,7 @@ consulting a doctor. If you are in crisis, contact local emergency services.
 
 ## Contents of this repository
 
-- `/en` English translation from Danish(planned)
+- `/en` English translation from Danish
 
 ## Citation
 
