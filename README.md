@@ -38,7 +38,7 @@ antidepressant tapering, KOT, MIT
 | 2. Physiology and neuroscience (2.1–2.18) | Adrenaline, noradrenaline, cortisol, amygdala, hippocampus, prefrontal cortex, LeDoux, Kahneman, Hebb, Kandel, Friston |
 | 3. Memory (3.1–3.9) | Episodic and semantic memory, reconsolidation, extinction, threat templates, thought experiments |
 | 4. Critique of the system (4.1–4.13) | Iatrogenesis, diagnosis and sickness identity, serotonin hypothesis, rating scales, drug-centred model |
-| 5. The KOT method (5.1–5.15) | Core principle, language discipline, daily practice, exposure, triage, assessment tools, language and anxiety |
+| 5. The CCT method (5.1–5.15) | Core principle, language discipline, daily practice, exposure, triage, assessment tools, language and anxiety |
 | 6. Situations (6.1–6.13) | Supermarkets, driving, transport, enclosed spaces, stage fright, escape barriers, safety behaviours |
 | 7. Illustrations (7.1–7.9) | Analogies and thought experiments |
 | 8. Prevention and extensions (8.1–8.6) | Schools, children's programmes, heredity, twin studies |
