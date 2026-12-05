@@ -2,7 +2,7 @@
 
 **Subtitle:** A mechanical challenge to the psychiatric paradigm
 **Author:** Thomas Fogh Vinter
-**Language:** Danish (original). Translations: planned.
+**Language:** English.
 
 ## Summary
 
