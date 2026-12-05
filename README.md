@@ -7,20 +7,19 @@
 ## Summary
 
 This book presents the author's theory of irrational anxiety, called the
-*Misinterpretation Theory* (MIT, Danish: Fejlfortolkningsteorien), and the
-method derived from it, *Kognitiv Overbevisningsteknik* (KOT).
+*Misinterpretation Theory* (MIT) and the method derived from it, *Cognitive Conviction Technique (CCT)*.
 
 The central claim is that persistent anxiety, particularly panic and
 agoraphobia, is maintained by fear of re-experiencing a bodily sensation
 (an adrenaline response) that was misinterpreted as dangerous, and stored in
-memory as a threat template. The book argues that this process can be
+memory as a threat template. The text argues that this process can be
 understood as a mechanical chain of physiology, interpretation and memory,
 and that correcting the interpretation can end the cycle. It positions
 itself as a critique of the biomedical and biopsychosocial models of anxiety.
 
-The book states its claims strongly and is written as an argument. It is
+The text states its claims strongly and is written as an argument. It is
 a theory and a practitioner's account, not a clinical trial. The claims have
-not been tested in controlled studies.
+not been tested in controlled studies because it is logic not illness.
 
 ## Keywords
 
