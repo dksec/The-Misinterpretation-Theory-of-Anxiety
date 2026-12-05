@@ -32,7 +32,7 @@ antidepressant tapering, KOT, MIT
 
 | Part | Content |
 |---|---|
-| Front matter | Colophon, medical disclaimer, table of contents |
+| Front matter | table of contents |
 | Prolog and Introduction | Core idea, history of anxiety, the broken-leg analogy |
 | 1. Foundations (1.0–1.17) | Scope against GAD, OCD and PTSD; the misinterpretation model; two-wave model; memory; elimination and necessity rules; Popper and falsifiability |
 | 2. Physiology and neuroscience (2.1–2.18) | Adrenaline, noradrenaline, cortisol, amygdala, hippocampus, prefrontal cortex, LeDoux, Kahneman, Hebb, Kandel, Friston |
