@@ -15,7 +15,7 @@ Where `Eₜ` is the initial everyday microdose of adrenaline (2 to 3 minute plas
 
 1. Demonstration of a repeatable, objective biological biomarker distinguishing panic anxiety from healthy survival chemistry.
 2. Controlled administration of physiological adrenaline to a fully informed person without catastrophic thoughts triggering clinical panic with fear of death.
-3. Demonstration of a person with 100% cognitive conviction that signals are harmless adrenaline who still develops persistent panic.
+3. Demonstration of a person with no memory of past anxiety and 100% cognitive conviction that signals are harmless adrenaline who still develops persistent panic.
 
 ## Repository Structure
 
