@@ -1,0 +1,15 @@
+# The Mechanics of Anxiety (MT & CPT)
+
+> A theoretical and biological reference work on normal adrenaline, linguistic misinterpretation, and cognitive uninstallation, licensed under CC BY 4.0.
+
+## Complete Monograph
+- [Complete Monograph (Single Markdown File)](the-mechanics-of-anxiety-complete.md)
+
+## Parts
+- [Part 1: Core Mechanics and Delimitation](docs/01-part-1-core-mechanics.md)
+- [Part 2: Biology and Memory Without Disease](docs/02-part-2-biology-and-memory.md)
+- [Part 3: Metaphors, Thought Experiments, and Everyday Traps](docs/03-part-3-metaphors-and-traps.md)
+- [Part 4: The Reckoning with Disease Language](docs/04-part-4-reckoning-with-disease-language.md)
+- [Part 5: CPT in Practice](docs/05-part-5-cpt-in-practice.md)
+- [Part 6: Glossary, the Ten Core Principles, and Conclusion](docs/06-part-6-glossary-and-principles.md)
+- [Part 7: Appendix, Scientific Foundation, and Bibliography](docs/07-part-7-appendix-and-references.md)

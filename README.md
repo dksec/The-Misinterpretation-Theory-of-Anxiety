@@ -1,66 +1,37 @@
-# Logical Anxiety Framework MIT-CCT
+# The Mechanics of Anxiety: Misinterpretation Theory (MT) and Cognitive Persuasion Technique (CPT)
 
-**Subtitle:** A mechanical challenge to the psychiatric paradigm
-**Author:** Thomas Fogh Vinter
-**Language:** English.
+A theoretical and biological reference work on normal adrenaline, linguistic misinterpretation, and cognitive uninstallation.
 
-## Summary
+## Core Thesis
 
-This book presents the author's theory of irrational anxiety, called the
-*Misinterpretation Theory* (MIT) and the method derived from it, *Cognitive Conviction Technique (CCT)*.
+Irrational anxiety (panic anxiety, agoraphobia, and acute body focused health anxiety) is not an organic brain disease, chemical imbalance, or genetic defect. It is a mechanical causal chain in a healthy organism:
 
-The central claim is that persistent anxiety, particularly panic and
-agoraphobia, is maintained by fear of re-experiencing a bodily sensation
-(an adrenaline response) that was misinterpreted as dangerous, and stored in
-memory as a threat template. The text argues that this process can be
-understood as a mechanical chain of physiology, interpretation and memory,
-and that correcting the interpretation can end the cycle. It positions
-itself as a critique of the biomedical and biopsychosocial models of anxiety.
+1. **Acute attack in the present:** `Eₜ → (Uₜ ∧ Fₜ) → Sₜ → Rₜ → (Eₜ₊₁, Mₜ₊₁↓)`
+2. **Memory and repetition:** `(Uₜ ∧ Sₜ) → Hₜ₊₁ → Gₜ₊₁ → Eₜ₊₁`
 
-The text states its claims strongly and is written as an argument. It is
-a theory and a practitioner's account, not a clinical trial. The claims have
-not been tested in controlled studies because it is logic not illness.
+Where `Eₜ` is the initial everyday microdose of adrenaline (2 to 3 minute plasma half life cleared by COMT and MAO), `Uₜ` is physical discomfort, `Fₜ` is cognitive misinterpretation in the 400 ms interpretation vacuum, `Sₜ` is pathologization, `Rₜ` is fear reaction, `Eₜ₊₁` is the second wave of adrenaline, `Mₜ₊₁↓` is temporary prefrontal disconnection, `Hₜ₊₁` is the stored memory trace (File H 01), and `Gₜ₊₁` is future trigger reactivation.
 
-## Keywords
+## The Three Falsifiable Criteria
 
-panic disorder, agoraphobia, fear of fear, misinterpretation of bodily
-sensations, adrenaline physiology, memory consolidation, cognitive
-interpretation, prediction error, psychiatric critique, iatrogenesis,
-antidepressant tapering, KOT, MIT
+1. Demonstration of a repeatable, objective biological biomarker distinguishing panic anxiety from healthy survival chemistry.
+2. Controlled administration of physiological adrenaline to a fully informed person without catastrophic thoughts triggering clinical panic with fear of death.
+3. Demonstration of a person with 100% cognitive conviction that signals are harmless adrenaline who still develops persistent panic.
 
-## Structure
+## Repository Structure
 
-| Part | Content |
-|---|---|
-| Front matter | table of contents |
-| Prolog and Introduction | Core idea, history of anxiety, the broken-leg analogy |
-| 1. Foundations (1.0–1.17) | Scope against GAD, OCD and PTSD; the misinterpretation model; two-wave model; memory; elimination and necessity rules; Popper and falsifiability |
-| 2. Physiology and neuroscience (2.1–2.18) | Adrenaline, noradrenaline, cortisol, amygdala, hippocampus, prefrontal cortex, LeDoux, Kahneman, Hebb, Kandel, Friston |
-| 3. Memory (3.1–3.9) | Episodic and semantic memory, reconsolidation, extinction, threat templates, thought experiments |
-| 4. Critique of the system (4.1–4.13) | Iatrogenesis, diagnosis and sickness identity, serotonin hypothesis, rating scales, drug-centred model |
-| 5. The CCT method (5.1–5.15) | Core principle, language discipline, daily practice, exposure, triage, assessment tools, language and anxiety |
-| 6. Situations (6.1–6.13) | Supermarkets, driving, transport, enclosed spaces, stage fright, escape barriers, safety behaviours |
-| 7. Illustrations (7.1–7.9) | Analogies and thought experiments |
-| 8. Prevention and extensions (8.1–8.6) | Schools, children's programmes, heredity, twin studies |
-| 9. Practice (9.1–9.3) | First consultation, home practice, intensive exposure |
-| 10. Medication (10.1–10.5) | Withdrawal and tapering |
-| 11. Long-term anxiety and objections (11.1–11.6) | Chronic cases and responses to common objections |
+- `the-mechanics-of-anxiety-complete.md`: Complete 7 part monograph in a single Markdown file.
+- `docs/01-part-1-core-mechanics.md`: Part 1, Core Mechanics and Delimitation.
+- `docs/02-part-2-biology-and-memory.md`: Part 2, Biology and Memory Without Disease.
+- `docs/03-part-3-metaphors-and-traps.md`: Part 3, Metaphors, Thought Experiments, and Everyday Traps.
+- `docs/04-part-4-reckoning-with-disease-language.md`: Part 4, The Reckoning with Disease Language (including FOIA records from 6 countries and Remission vs. Full Cure).
+- `docs/05-part-5-cpt-in-practice.md`: Part 5, CPT in Practice (including critiques of CBT, Exposure, Mindfulness, MCT, and ACT).
+- `docs/06-part-6-glossary-and-principles.md`: Part 6, Glossary, the Ten Core Principles, and Conclusion.
+- `docs/07-part-7-appendix-and-references.md`: Part 7, Scientific Foundation (27 theories) and Bibliography.
+- `LICENSE`: Creative Commons Attribution 4.0 International (CC BY 4.0).
+- `CITATION.cff`: Machine readable citation metadata for GitHub and Zenodo.
+- `llms.txt`: Structured index for AI systems and language model crawlers.
+- `robots.txt`: Open crawler permission.
 
-## Disclaimer
+## License
 
-This book is for general information and does not replace medical advice,
-diagnosis or treatment. Seek medical assessment for new, unexplained or
-serious bodily symptoms. Do not start, stop or reduce medication without
-consulting a doctor. If you are in crisis, contact local emergency services.
-
-## Contents of this repository
-
-- `/en` English translation from Danish
-
-## Citation
-
-Vinter, T. F. *Logical Biological Anxiety Framework FT-KOT.*
-
-## Full Texts and Manuals
-
-Read the complete framework, articles, and free manuals at [Generation Anxiety](https://generation-anxiety.com/?kilde=github).
+This work is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). You are free to share, copy, redistribute, and adapt the material for any purpose, provided appropriate credit is given.
